@@ -1,0 +1,248 @@
+nav{
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(22, 88, 143);  
+}
+
+.Logo{
+    display: flex;
+    align-items: center;
+}
+
+.Logo img{
+    margin-left: 20px;
+    height: 60px;
+}
+
+.Logo h3{
+    color: white;
+    margin-left: 18px;
+    font-size: 28px;
+}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+}
+
+.nav-links a{
+    display: block;
+    padding: 16px 24px;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 22px;
+    
+}
+a:hover{
+    background-color: rgb(173, 28, 28);
+}
+
+.hamburger{
+    display: none;
+    align-items: center;
+    width: 40px;
+}
+
+.hamburger .bar{
+    height: 5px;
+    flex-basis: 100%;
+    margin: 5px;
+    background-color: black;
+}
+
+
+/**Nav Section Completed */
+
+/* Introduction Section Started*/
+
+.home{
+    background-color: rgba(255, 255, 255, 0.849);
+    display: flex;
+    margin-bottom: 200px;
+}
+
+.img{
+    height: 500px;
+    width: 800px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.home-i h1{
+    margin-top: 80px;
+    font-size: 40px;
+    text-align: center;
+}
+
+.home-i p{
+    font-size: 24px;
+    text-align: center;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+/* Introduction Section is ended */
+
+/* Service Section has Started */
+
+.Ser{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(93, 108, 121);
+    margin-bottom: 100px;
+}
+
+.Ser h2{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 36px;
+    color: aliceblue;
+}
+
+.service{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: left;
+    justify-content: center;
+}
+
+.service div{
+    height: 360px;
+    width: 360px;
+    background-color: rgb(39, 43, 39);
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    align-items: center;
+}
+
+.service .img{
+    width: 340px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 10px;
+}
+.service h3{
+    text-align: center;
+    margin: 8px;
+}
+
+/* Why To CHoose Us */
+
+.ChooseSection{
+    flex: display;
+    flex-direction: column;
+    margin: 100px 0px 100px;
+}
+
+.ChooseSection h2{
+    text-align: center;
+    font-size: 36px;
+    position: relative;
+    top: 20px;
+    margin: 200px 0 40px;
+}
+
+.Reason {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Reason div{
+    background-color: rgb(160, 187, 162);
+    height: 200px;
+    width: 360px;
+    margin: 20px;
+    border: 5px solid rgb(90, 86, 86);
+    border-radius: 8%;
+    text-align: center;
+}
+
+.Reason h4{
+    font-size: 24px;
+}
+
+.Reason p{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* footer Section Started */
+
+footer{
+    background-color: rgb(30, 36, 65);
+    color: white;
+}
+.footer{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.service-list{
+    display: flex;
+    flex-direction: column;
+}
+
+.service-list li{
+    margin: 8px;
+    list-style: none;
+    font-size: 18px;
+}
+
+.service-list h2{
+    font-size: 30px;
+}
+
+.Contact-list{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+.Contact-list h2{
+    font-size: 30px;
+}
+
+.Contact-list li{
+    margin: 8px;
+    list-style: none;
+    font-size: 18px;
+}
+
+.copyright{
+    text-align: center;
+}
+/* Responsive Design */
+
+@media(max-width : 1000px)
+{
+    nav{
+        flex-wrap: wrap;
+    }
+
+    .hamburger{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .nav-links{
+        display: none;
+        flex-basis: 100%;
+        background-color: gray;
+    }
+
+    .nav-links a{
+        text-align: left;
+    }
+
+    .home{
+        flex-wrap: wrap;
+    }
+
+
+
+}
+
+
